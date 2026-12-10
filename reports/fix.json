@@ -1,0 +1,1289 @@
+{
+  "site": "https://rumah.kayu.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/category/berita/page/12/",
+      "score": 76,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/page/12/",
+      "score": 76,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 84,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-ambon",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-balikpapan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-banda-aceh",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bandar-lampung",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bandung-barat",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bandung",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-banjar",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-banjarbaru",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-banjarmasin",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-batam",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-batang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-batu",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bau-bau",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bekasi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bengkulu",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bima",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-binjai",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bitung",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-blitar",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-blora",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bogor",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bojonegoro",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bontang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-boyolali",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-brebes",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-bukit-tinggi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-cianjur",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-cilacap",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-cilegon",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-cimahi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-cirebon",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-denpasar",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-depok",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-dumai",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-garut",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-gorontalo",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-gresik",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-indramayu",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jakarta-barat",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jakarta-pusat",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jakarta-selatan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jakarta-timur",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jakarta-utara",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jambi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jayapura",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-jepara",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-karawang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-kediri",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-kepulauan-seribu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-kudus",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-kuningan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-kupang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-lamongan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-langsa",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-lhokseumawe",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-lubuklinggau",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-lumajang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-madiun",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-magelang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-magetan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-majalengka",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-makassar",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-malang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-manado",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-mataram",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-medan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-metro",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-mojokerto",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-nganjuk",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-ngawi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pacitan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-padang-sidempuan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-padang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-palangkaraya",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-palembang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-palopo",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-palu",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pangkalpinang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-parepare",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pasuruan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pati",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pekalongan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pekanbaru",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pematangsiantar",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-pontianak",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-prabumulih",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-probolinggo",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-purwakarta",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-salatiga",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-samarinda",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-semarang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-serang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-sidoarjo",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-singkawang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-solo",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-sorong",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-subang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-sukabumi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-sumedang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-surabaya",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-surakarta",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tangerang-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tangerang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tanjungbalai",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tanjungpinang",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tarakan",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tasikmalaya",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tebingtinggi",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tegal",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-ternate",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-tuban",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-kayu-yogyakarta",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wpforms/cache/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
